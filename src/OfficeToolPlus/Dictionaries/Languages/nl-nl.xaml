@@ -12,7 +12,7 @@
 
     <!-- Eula content -->
     <sys:String x:Key="Eula.Title">Licentievoorwaarden</sys:String>
-    <sys:String x:Key="Eula.Content">Als u deze software wilt gebruiken, moet u akkoord gaan met de [Software Licentievoorwaarden]({0}) en [Microsoft Services Overeenkomst]({1}).</sys:String>
+    <sys:String x:Key="Eula.Content">Door deze software te gebruiken, gaat u akkoord met de [Licentievoorwaarden voor de software]({0}) en de [Microsoft-servicesovereenkomst]({1}).&#x000A;&#x000A;Deze software is uitsluitend bestemd voor niet-commercieel gebruik. Als u niet akkoord gaat met deze voorwaarden, klikt u op "Nee" om de toepassing af te sluiten.</sys:String>
 
     <!-- Custom control -->
     <sys:String x:Key="Yerong_String_ToggleButton.Unset">Uitgeschakeld</sys:String>
@@ -977,7 +977,7 @@
     <sys:String x:Key="Err_Folder_Permissions_Incorrect">One or more folder permissions are incorrect, and we were unable to fix them. Please restart your system and try again, or contact technical support for assistance.</sys:String>
     <sys:String x:Key="Err_Installation_Is_In_Progress">Another Office installation is in progress, check the Windows taskbar for status.</sys:String>
     <sys:String x:Key="Err_Installer_Exited">Office Deployment Tool is abnormaal afgesloten.</sys:String>
-    <sys:String x:Key="Err_Prepare_To_Download_Office">Kan geen versie informatie verkrijgen. Probeer het opnieuw of gebruik Office Deployment Tool.</sys:String>
+    <sys:String x:Key="Err_Prepare_To_Download_Office">Unable to get Office version information. Please check your Internet connection or proxy settings, then try again.</sys:String>
     <sys:String x:Key="Err_Create_ISO">Geen Office-installatiebestanden gevonden. Download eerst de installatiebestanden of selecteer bestaande installatiebestanden en probeer het opnieuw.</sys:String>
     <sys:String x:Key="Err_WPA_Registry">An error was found in the WPA registry. Please follow [the instructions]({0}) to fix the error.</sys:String>
     <sys:String x:Key="Err_Query_Office_Licenses">Kan Office licenties niet opvragen. Probeer het opnieuw.</sys:String>
